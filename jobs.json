@@ -1,4 +1,39 @@
 {
-  "checkedAt": "2026-12-26T00:01:26+05:30",
-  "jobs": []
+  "checkedAt": "2026-12-26T16:38:24+05:30",
+  "jobs": [
+    {
+      "id": "blumetra-associate-data-engineer-4505277672",
+      "company": "Blumetra Solutions",
+      "initials": "BS",
+      "title": "Associate Data Engineer (Fresher)",
+      "track": "General Data Engineering",
+      "type": "Fresher job",
+      "location": "Hyderabad, Telangana · Hybrid (3 days in office)",
+      "postedAt": "2026-12-26T12:33:00+05:30",
+      "postedDisplay": "26 Dec 2026; employer LinkedIn job ID 4505277672, fresh listing with 70% academic requirement (older IIT/NIT-only postings differ).",
+      "checked": "2026-12-26T16:38:24+05:30",
+      "category": "review",
+      "source": "Blumetra Solutions employer LinkedIn job listing",
+      "sourceUrl": "https://in.linkedin.com/jobs/view/data-engineers-fresher-at-blumetra-solutions-4505277672",
+      "applyUrl": "https://in.linkedin.com/jobs/view/data-engineers-fresher-at-blumetra-solutions-4505277672",
+      "skills": [
+        "Python",
+        "SQL",
+        "ETL/ELT",
+        "Data pipelines",
+        "Data validation",
+        "Relational databases",
+        "APIs",
+        "Data structures and algorithms",
+        "AI/GenAI fundamentals"
+      ],
+      "compensation": "₹4–5 LPA (employer-stated base pay)",
+      "deadline": "Not stated; online test link active from 4 Jan 2027 for shortlisted candidates",
+      "status": "review",
+      "match": "Review the employer listing for the role requirements and your suitability.",
+      "eligibility": "Check graduating year, work authorization, experience and availability in the employer posting.",
+      "verification": "A public application listing was checked at the time shown. Confirm the posting is still open before applying.",
+      "action": "Apply directly with the employer. Never pay a recruitment fee."
+    }
+  ]
 }
