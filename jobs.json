@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-29T09:42:10+05:30",
+  "checkedAt": "2026-12-29T18:38:39+05:30",
   "jobs": [
     {
       "id": "blumetra-associate-data-engineer-4505277672",
@@ -11,7 +11,7 @@
       "location": "Hyderabad, Telangana · Hybrid (3 days in office)",
       "postedAt": "2026-12-26T12:33:00+05:30",
       "postedDisplay": "26 Dec 2026; employer LinkedIn job ID 4505277672, fresh listing with 70% academic requirement (older IIT/NIT-only postings differ).",
-      "checked": "2026-12-29T09:42:10+05:30",
+      "checked": "2026-12-29T18:38:39+05:30",
       "category": "review",
       "source": "Blumetra Solutions employer LinkedIn job listing",
       "sourceUrl": "https://in.linkedin.com/jobs/view/data-engineers-fresher-at-blumetra-solutions-4505277672",
@@ -45,7 +45,7 @@
       "location": "Pune, Maharashtra (hybrid)",
       "postedAt": "2026-12-27",
       "postedDisplay": "27 Dec 2026 (date shown by Indeed-indexed job tracker; exact original time unavailable)",
-      "checked": "2026-12-29T09:42:10+05:30",
+      "checked": "2026-12-29T18:38:39+05:30",
       "category": "review",
       "source": "Indeed employer listing; NGJ posting-date corroboration",
       "sourceUrl": "https://in.indeed.com/viewjob?jk=b1841157418dacdd",
@@ -67,40 +67,6 @@
       "eligibility": "Freshers to 1 year accepted; relevant degree sought. Current student eligibility not specified.",
       "verification": "Exact Indeed listing shows Apply. OnboardWorks offers recruitment and career-development services; underlying hiring employer and no-fee terms are not independently confirmed.",
       "action": "Confirm this is a salaried job and identify the employer before sharing personal data. Never pay a recruitment or training fee."
-    },
-    {
-      "id": "acadia-ai-forward-analytics-engineer-intern-1899278",
-      "company": "Acadia",
-      "initials": "AC",
-      "title": "AI-forward Analytics Engineer Intern",
-      "track": "General Data Engineering",
-      "type": "Internship",
-      "location": "Remote, India",
-      "postedAt": "2026-12-28",
-      "postedDisplay": "28 Dec 2026 on Unstop (role-specific employer listing; wider Academy campaign advertised earlier in December)",
-      "checked": "2026-12-29T09:42:10+05:30",
-      "category": "review",
-      "source": "Acadia employer listing on Unstop; official Acadia Careers India",
-      "sourceUrl": "https://api.unstop.com/internships/ai-forward-analytics-engineer-internship-acadia-1899278",
-      "applyUrl": "https://forms.gle/TVuUq9Jx6x48QTzN7",
-      "officialUrl": "https://sites.google.com/acadia.io/acadia-careers-india/home",
-      "skills": [
-        "SQL",
-        "Python",
-        "Pandas",
-        "Git",
-        "Dimensional modeling",
-        "Data quality",
-        "dbt (optional)",
-        "Snowflake / BigQuery (optional prior experience)"
-      ],
-      "compensation": "₹30,000/month for six months; possible full-time conversion based on performance",
-      "deadline": "8 Jan 2027, 11:59 PM IST (Unstop)",
-      "status": "review",
-      "match": "Analytics engineering: build reliable SQL/dbt data models, metrics and quality checks supporting AI tools.",
-      "eligibility": "Degree must be completed before the program starts. Internships and projects count as experience; no minimum years stated. Confirm start date and graduation eligibility. Six months; core hours 2:30–11:30 PM IST, shifting one hour earlier during US daylight saving time.",
-      "verification": "Employer Unstop listing shows Apply and free registration. Official Acadia website and role JD match; official form requires Google sign-in, so screening requirements beyond the published JD are not verified.",
-      "action": "Apply through employer form after confirming eligibility; never pay recruitment fees."
     }
   ]
 }
